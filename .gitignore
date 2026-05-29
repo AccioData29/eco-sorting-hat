@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+.env/
+ENV/
+.virtualenv/
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Modelos descargados (Hugging Face cache)
+.cache/
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Imágenes capturadas (datos generados en tiempo de ejecución)
+capturas/*.jpg
+capturas/*.jpeg
+capturas/*.jfif
+capturas/*.png
+capturas/*.bmp
+capturas/*.webp
+
+# IDEs y editores
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+# Arduino IDE
+build/
+*.elf
+*.hex
+*.bin
+*.map
+esp32_clasificador/build/
+esp32_clasificador/.arduino*/
+
+# Sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
