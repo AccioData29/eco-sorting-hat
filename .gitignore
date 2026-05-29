@@ -31,13 +31,6 @@ models/
 *.pt
 *.pth
 
-# Imágenes capturadas (datos generados en tiempo de ejecución)
-capturas/*.jpg
-capturas/*.jpeg
-capturas/*.jfif
-capturas/*.png
-capturas/*.bmp
-capturas/*.webp
 
 # IDEs y editores
 .vscode/
